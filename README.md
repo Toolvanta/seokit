@@ -9,7 +9,7 @@ SEO Toolkit is a reference desk of 15 technical SEO tools for site owners, blogg
 | Folder | `.` (repo root) |
 | Live URL | https://seokit.netlify.app |
 | Category | C. Developer & Data |
-| Sister projects | CSV Toolkit (csvbench.netlify.app), JSON & Data Converter (jsonbench.netlify.app), Developer Code Converters (codeconvert.netlify.app), Developer and Text Utilities (devutils.netlify.app) |
+| Sister projects | CSV Toolkit (csvbench.netlify.app), JSON & Data Converter (jsonbench.netlify.app), Developer Code Converters (toolvanta-codeconvert.netlify.app), Developer and Text Utilities (toolvanta-devutils.netlify.app) |
 | Local dev port | 4199 (`npm run dev`, `next dev -p 4199`) |
 | Tools ready | 4 of 15: Hreflang tag generator, Title/description pixel-length checker, Schema.org JSON-LD generator, Meta tag preview |
 | Audience 1: site owners | Owners of small business sites (a clinic in Rawalpindi, a tuition academy in Lahore, a Shopify-style store) who want their pages to look right in Google and in WhatsApp shares, without paying for an SEO suite |
